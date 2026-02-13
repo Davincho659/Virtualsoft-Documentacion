@@ -1,26 +1,8 @@
-# Page
-
-sad
-
-
-
-asf
-
-asf
-
-saf
-
-saf
-
-sf
-
-asfas
+# Backoffice manual de usuario
 
 <details>
 
-<summary>g</summary>
-
-gg
+<summary></summary>
 
 
 
